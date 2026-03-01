@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samudriv Enterprises Pvt Ltd | Security Solutions</title>
+    <meta name="description" content="Samudriv Enterprises - Professional Security Services in India. Manned Guarding, CCTV, Alarm Systems, Access Control, Event Security.">
+    <style>
+        /* ALL STYLES - Copy everything */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; }
+        a { text-decoration: none; }
+
+        /* Header */
+        header { background: #0a1f2e; padding: 1rem 0; position: fixed; width: 100%; top: 0; z-index: 1000; }
+        nav { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        .logo { display: flex; align-items: center; gap: 10px; }
+        .logo-icon { width: 40px; height: 40px; background: #00d4ff; border-radius: 5px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; }
+        .logo-text { color: #fff; font-size: 1.3rem; font-weight: bold; }
+        .logo-text span { color: #00d4ff; }
+        .nav-links { display: flex; gap: 2rem; }
+        .nav-links a { color: #fff; transition: color 0.3s; }
+        .nav-links a:hover { color: #00d4ff; }
+
+        /* Hero */
+        .hero { height: 100vh; background: linear-gradient(rgba(10, 31, 46, 0.9), rgba(10, 31, 46, 0.8)), url('https://images.unsplash.com/photo-1557597774-9d273605dfa9?w=1920'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; text-align: center; color: #fff; padding: 0 2rem; }
+        .hero-content h1 { font-size: 3.5rem; margin-bottom: 1rem; }
+        .hero-content p { font-size: 1.3rem; margin-bottom: 2rem; max-width: 700px; margin-left: auto; margin-right: auto; color: #ccc; }
+        .btn { display: inline-block; padding: 15px 40px; background: #00d4ff; color: #0a1f2e; border-radius: 5px; font-weight: bold; transition: all 0.3s; margin: 5px; border: none; cursor: pointer; font-size: 1rem; }
+        .btn:hover { background: #00a8cc; transform: translateY(-2px); }
+        .btn-whatsapp { background: #25d366; color: #fff; }
+        .btn-whatsapp:hover { background: #20bd5a; }
+
+        /* Stats */
+        .stats { background: #0a1f2e; padding: 3rem 2rem; }
+        .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); max-width: 1200px; margin: 0 auto; text-align: center; color: #fff; }
+        .stat-item h2 { font-size: 2.5rem; color: #00d4ff; }
+
+        /* Services */
+        .services { padding: 5rem 2rem; background: #f5f5f5; }
+        .section-title { text-align: center; margin-bottom: 3rem; }
+        .section-title h2 { font-size: 2.5rem; margin-bottom: 0.5rem; color: #0a1f2e; }
+        .section-title p { color: #666; }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; max-width: 1200px; margin: 0 auto; }
+        .service-card { background: #fff; padding: 2rem; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); transition: transform 0.3s; text-align: center; }
+        .service-card:hover { transform: translateY(-10px); }
+        .service-icon { width: 70px; height: 70px; background: #e6f7ff; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; font-size: 2rem; }
+        .service-card h3 { margin-bottom: 1rem; color: #0a1f2e; }
+
+        /* Why Us */
+        .why-us { padding: 5rem 2rem; background: #fff; }
+        .why-us-content { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; max-width: 1200px; margin: 0 auto; align-items: center; }
+        .why-us-text h2 { font-size: 2.5rem; margin-bottom: 1.5rem; color: #0a1f2e; }
+        .why-us-list li { padding: 10px 0; display: flex; align-items: center; gap: 10px; }
+        .check-icon { color: #00d4ff; font-size: 1.2rem; }
+        .why-us-image img { width: 100%; border-radius: 10px; }
+
+        /* Contact */
+        .contact { padding: 5rem 2rem; background: #f5f5f5; }
+        .contact-container { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; max-width: 1200px; margin: 0 auto; }
+        .contact-info h2 { font-size: 2rem; margin-bottom: 1.5rem; color: #0a1f2e; }
+        .contact-item { display: flex; align-items: center; gap: 15px; margin-bottom: 1.5rem; }
+        .contact-icon { width: 50px; height: 50px; background: #0a1f2e; color: #00d4ff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; }
+        .contact-form { background: #fff; padding: 2rem; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); }
+        .contact-form input, .contact-form textarea, .contact-form select { width: 100%; padding: 12px; margin-bottom: 1rem; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem; }
+        .contact-form textarea { height: 120px; }
+
+        /* Footer */
+        footer { background: #0a1f2e; color: #fff; padding: 3rem 2rem; }
+        .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; max-width: 1200px; margin: 0 auto; }
+        .footer-section h3 { margin-bottom: 1rem; color: #00d4ff; }
+        .footer-section ul { list-style: none; }
+        .footer-section ul li { margin-bottom: 0.5rem; }
+        .footer-section a { color: #ccc; }
+        .footer-bottom { text-align: center; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1); color: #ccc; }
+
+        /* WhatsApp Float Button */
+        .whatsapp-float { position: fixed; bottom: 20px; right: 20px; background: #25d366; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 2px 2px 10px rgba(0,0,0,0.3); z-index: 1000; }
+        .whatsapp-float img { width: 35px; height: 35px; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2rem; }
+            .stats-grid { grid-template-columns: repeat(2, 1fr); }
+            .why-us-content, .contact-container { grid-template-columns: 1fr; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <div class="logo">
+                <div class="logo-icon">🛡️</div>
+                <div class="logo-text">Samudriv <span>Enterprises</span></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#why-us">Why Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Samudriv Enterprises Pvt Ltd</h1>
+            <p>Professional Security Solutions You Can Trust. Protecting What Matters Most.</p>
+            <a href="#contact" class="btn btn-whatsapp">📱 Get Quote on WhatsApp</a>
+            <a href="#services" class="btn">Our Services</a>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-item"><h2>15+</h2><p>Years Experience</p></div>
+            <div class="stat-item"><h2>500+</h2><p>Clients Protected</p></div>
+            <div class="stat-item"><h2>100+</h2><p>Security Guards</p></div>
+            <div class="stat-item"><h2>24/7</h2><p>Support Available</p></div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <div class="section-title">
+            <h2>Our Security Services</h2>
+            <p>Comprehensive protection for your business and assets</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">👮</div>
+                <h3>Manned Guarding</h3>
+                <p>Professional security guards for commercial buildings, residential complexes, and industrial sites.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🎥</div>
+                <h3>CCTV Surveillance</h3>
+                <p>Advanced video monitoring systems with remote access and 24/7 recording.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🚨</div>
+                <h3>Alarm Systems</h3>
+                <p>Smart alarm systems for burglary, fire, and emergency situations.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🔑</div>
+                <h3>Access Control</h3>
+                <p>Biometric and card-based access systems for restricted areas.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🏢</div>
+                <h3>Event Security</h3>
+                <p>Professional security personnel for corporate events and special occasions.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🚗</div>
+                <h3>VIP Protection</h3>
+                <p>Discreet and highly trained bodyguards for executives and dignitaries.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="why-us" id="why-us">
+        <div class="why-us-content">
+            <div class="why-us-text">
+                <h2>Why Choose Samudriv Enterprises?</h2>
+                <ul class="why-us-list">
+                    <li><span class="check-icon">✓</span> Licensed & Certified Security Provider</li>
+                    <li><span class="check-icon">✓</span> Well-Trained & Verified Security Personnel</li>
+                    <li><span class="check-icon">✓</span> 24/7 Emergency Response Team</li>
+                    <li><span class="check-icon">✓</span> Advanced Technology & Equipment</li>
+                    <li><span class="check-icon">✓</span> Customized Security Solutions</li>
+                    <li><span class="check-icon">✓</span> Competitive Pricing</li>
+                    <li><span class="check-icon">✓</span> ISO 9001:2015 Certified</li>
+                    <li><span class="check-icon">✓</span> Pan-India Service Coverage</li>
+                </ul>
+            </div>
+            <div class="why-us-image">
+                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600" alt="Security Team">
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="section-title">
+            <h2>Contact Us</h2>
+            <p>Get a free security consultation</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Get In Touch</h2>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div><strong>Address:</strong><br>Samudriv Enterprises Pvt Ltd<br>[Your Address Here]</div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div><strong>Phone:</strong><br>+91 7702380970<br>+91 8143107044</div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">✉️</div>
+                    <div><strong>Email:</strong><br>info@samudriventerprises.com</div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">🌐</div>
+                    <div><strong>Working Hours:</strong><br>24/7 Emergency Support</div>
+                </div>
+            </div>
+
+            <!-- INQUIRY FORM -->
+            <div class="contact-form">
+                <form id="inquiryForm">
+                    <input type="text" id="name" placeholder="Your Name *" required>
+                    <input type="tel" id="phone" placeholder="Phone Number *" required>
+                    <input type="email" id="email" placeholder="Email (Optional)">
+                    <select id="service" required>
+                        <option value="">Select Service *</option>
+                        <option value="Manned Guarding">Manned Guarding</option>
+                        <option value="CCTV Surveillance">CCTV Surveillance</option>
+                        <option value="Alarm Systems">Alarm Systems</option>
+                        <option value="Access Control">Access Control</option>
+                        <option value="Event Security">Event Security</option>
+                        <option value="VIP Protection">VIP Protection</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <textarea id="message" placeholder="Describe your security requirements..." required></textarea>
+                    <button type="submit" class="btn btn-whatsapp" style="width: 100%;">📱 Send via WhatsApp</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Samudriv Enterprises Pvt Ltd</h3>
+                <p>Your trusted partner for professional security solutions since 2010.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#why-us">Why Choose Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#">Manned Guarding</a></li>
+                    <li><a href="#">CCTV Surveillance</a></li>
+                    <li><a href="#">Alarm Systems</a></li>
+                    <li><a href="#">Access Control</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Certifications</h3>
+                <ul>
+                    <li>ISO 9001:2015 Certified</li>
+                    <li>PSARA License Approved</li>
+                    <li>NSRA Membership</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Samudriv Enterprises Pvt Ltd. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOAT BUTTON -->
+    <a href="https://wa.me/YOUR_PHONE_NUMBER?text=Hi Samudriv Enterprises, I'm interested in your security services."
+       class="whatsapp-float" target="_blank">
+       <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+
+    <!-- WHATSAPP FORM SCRIPT -->
+    <script>
+        document.getElementById('inquiryForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const email = document.getElementById('email').value;
+            const service = document.getElementById('service').value;
+            const message = document.getElementById('message').value;
+
+            // ======== CHANGE THIS TO YOUR PHONE NUMBER ========
+            // Format: country code + number (no + or spaces)
+            // Example: 919876543210 for India
+            const whatsappNumber = 'YOUR_PHONE_NUMBER';
+            // =================================================
+
+            const formattedMessage = `*🛡️ New Inquiry - Samudriv Enterprises*\n\n` +
+                `*Name:* ${name}\n` +
+                `*Phone:* ${phone}\n` +
+                `*Email:* ${email || 'Not provided'}\n` +
+                `*Service:* ${service}\n` +
+                `*Message:* ${message}\n\n` +
+                `_Sent from website_`;
+
+            const encodedMessage = encodeURIComponent(formattedMessage);
+            const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+
+            window.open(whatsappUrl, '_blank');
+        });
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+
+</body>
+</html>
